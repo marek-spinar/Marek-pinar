@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Monsieur+La+Doulaise&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Monsieur+La+Doulaise&family=Playwrite+CZ:wght@100..400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+    background-color: white;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* přidat tuto řádku */
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(5, 150, 0);
+    transition: 1000ms;
+    padding: 5px;
+    font-weight: bold;
+}
+
+nav a{
+    font-family: "Quicksand", sans-serif;
+    color: white;
+    font-size: 1em;
+    text-decoration: none;
+    text-align: center;
+    transition: 900ms;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 0px 0px 10px 10px;
+    border-bottom: 1px solid rgb(255, 195, 195);
+}
+
+h1{
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: black;
+  text-align: center;
+  font-size: 3em;
+  padding: 10px 10px 0px 10px;
+  margin-bottom: 5px;
+}
+
+p{
+    text-align: center;
+    padding: 0px;
+    font-family: "Dancing Script", cursive;
+    font-weight: 200;
+    font-size: 1.2em;
+    margin: 0px;
+}
+
+
+main {
+    flex: 1;  
+}
+
+ main a{
+        text-decoration: none;
+        font-size: 2.5em;
+        color: black;
+        padding: 15px;
+        text-align: center;
+        margin: 40px;
+        border: 5px solid black;
+        display: inline-block;
+        border-radius: 30px;
+        display: block;
+    }
+
+
+footer {
+    background-color: rgb(50, 50, 50);
+    color: white;
+    text-align: right;
+    padding: 7px;
+}
+
+.paticka {
+    font-size: 1em;
+    margin: 10px 20px;
+    font-family: "Quicksand", sans-serif;
+    font-style: normal;
+    text-align: :right;
+}
+
+
+@media (min-width: 800px){
+    nav {
+        flex-direction: row;
+        justify-content: center;
+        border-radius: 0px 0px 5px 5px;
+        margin: 0px;
+        padding: 10px;
+    }
+
+    nav a:hover {
+        color: rgb(255, 195, 195);
+        font-size: 2em;
+        font-weight: bold;
+        border: 3px solid white;
+        border-radius: 20px;
+        margin: 10px;
+        padding: 15px 20px;
+        background-color: rgb(0, 65, 2);
+    }
+
+    nav a {
+     border-bottom: 2px solid rgb(194, 194, 103);
+     font-size: 1.7em;
+     padding: 10px 15px;
+     margin: 20px;
+    }
+
+    nav:hover {
+        background-color: rgb(0, 105, 4);
+        border-radius: 80px;
+        margin: 10px 80px;
+        box-shadow: 15px 15px 40px black;
+        padding: 10px;
+    }
+
+    .marek_spinar {
+        color: white;
+        font-size: 1.7em;
+        text-decoration: none;
+        text-align: right;
+        flex-direction: row;
+        justify-content: right;
+        padding: 10px 15px;
+        margin: 20px;
+    }
+
+
+    h1{
+        flex-direction: row;
+        justify-content: center;
+        filter: drop-shadow(10px 10px 10px black);
+    }
+
+}
